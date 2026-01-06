@@ -1,0 +1,31 @@
+
+وجه المقارنة:	Visual Studio Code	......................         Git
+المهمة الأساسية:	كتابة وتعديل الكود.	 ..................              حفظ تاريخ التعديلات وإدارة النسخ     .
+هل تراه أمامك؟:	نعم، له واجهة رسومية للكتابة.  ..............   	يعمل غالباً عبر الأوامر (Terminal) أو خلف الكواليس.
+الناتج:	   ملفات برمجية (HTML, JS, Python).	.....................         مستودع (Repository) يحتوي على سجل التعديلات.
+
+
+for write we should be use VS code && and for To protect and manage what you have written you should be use Git
+
+						👇👇When we Use Github👇👇
+1- we must link VS code by github account use Terminal in VS code and following this steps👇👇
+
+	A- git config -- global user.name "mervatMohamed"
+	B- git config -- global user.email "movyvat@gmail.com"
+	C- git config -- global -- list        here will we appear my Email  and my userName
+
+	D- make Repository into github 
+	  1- click on new
+	  2- Repository name .... for Example ==>>  "learngithub"
+	  3- Description --- we Describe like this ==>>> how make account in github and put project
+	  4- select public
+	  5- click on Create Repository ==>> it will make link ==>> "https://github.com/movycat-hub/learngithub.git"
+
+
+	E- in Vs sode  git init
+	F- git add .
+	G- git status
+	H- git commit -m  "learn about Github"
+	I- git remote add origin https://github.com/movycat-hub/learngithub.git
+	J- git branch -M main
+	K- git push -u origin main
